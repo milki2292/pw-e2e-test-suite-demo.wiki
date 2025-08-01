@@ -1,5 +1,5 @@
 # 🔧 Project Overview
-This project contains a collection of automated tests using Playwright for a set of real-world demo websites. It’s structured to demonstrate essential test coverage types (login, forms, search, UI elements, API, responsive testing, etc.), with clean code and CI integration — perfect for recruiters and teams evaluating your automation capabilities.
+This project contains a collection of automated tests using Playwright for a set of real-world demo websites. It’s structured to demonstrate essential test coverage types (login, forms, search, UI elements, API, responsive testing, etc.), with clean code and CI integration - perfect for recruiters and teams evaluating your automation capabilities.
 
 ## ✅ Test Modules & Coverage Areas
 ### 📌 1. User Login & Session Management
